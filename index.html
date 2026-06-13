@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Révision - Accueil des modules</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="home-container">
+        <div class="home-card">
+            <!-- En-tête -->
+            <div class="header">
+                <h1>
+                    <i class="fas fa-graduation-cap"></i> 
+                    Plateforme de Révision
+                </h1>
+                <p>Bienvenue sur votre espace de révision interactif. Choisissez un module ci-dessous pour accéder aux résumés, QCM, exercices et tests.</p>
+            </div>
+
+            <!-- Statistiques -->
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number" id="moduleCount">0</div>
+                    <div class="stat-label">Modules disponibles</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">QCM interactifs</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Exercices pratiques</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Accès illimité</div>
+                </div>
+            </div>
+
+            <!-- Navigation rapide -->
+            <div class="home-nav" style="text-align:center; margin:1rem 0 0.5rem;">
+                <a class="home-link" href="#why" style="margin-right:0.8rem; color:#93c5fd; text-decoration:none;">Pourquoi réviser ici</a>
+                <a class="home-link" href="#modulesGrid" style="color:#93c5fd; text-decoration:none;">Modules disponibles</a>
+            </div>
+
+            <!-- Avantages -->
+            <div id="why" class="advantages-section">
+                <div class="card advantage-summary">
+                    <h2><i class="fas fa-star"></i> Pourquoi réviser ici</h2>
+                    <p class="adv-lead">Un parcours de révision conçu pour maximiser votre efficacité et votre réussite :</p>
+                    <ul>
+                        <li>Contenu structuré par chapitres pour un apprentissage progressif et clair</li>
+                        <li>QCM interactifs avec correction instantanée pour s'entraîner efficacement</li>
+                        <li>Questions/Réponses synthétiques pour mémorisation rapide</li>
+                        <li>Exercices pratiques corrigés et tests de synthèse pour valider vos acquis</li>
+                        <li>Supports PDF et accès illimité pour réviser à votre rythme</li>
+                        <li>Orientation examen : exercices ciblés et parcours pédagogique focalisé sur la réussite</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- CATÉGORIES -->
+            <div class="categories-container">
+                <button class="category-btn active" data-category="Tous">
+                    Tous
+                </button>
+                <button class="category-btn" data-category="Développement">
+                    Développement
+                </button>
+                <button class="category-btn" data-category="Réseau & Sécurité">
+                    Réseau & Sécurité
+                </button>
+                <button class="category-btn" data-category="IA & Data">
+                    IA & Data
+                </button>
+                <button class="category-btn" data-category="Systèmes">
+                    Systèmes
+                </button>
+                <button class="category-btn" data-category="Données & Modélisation">
+                    Données
+                </button>
+                <button class="category-btn" data-category="Autres">
+                    Autres
+                </button>
+            </div>
+            <!-- RECHERCHE -->
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input 
+                        type="text"
+                        id="searchInput"
+                        placeholder="Rechercher un module..."
+                    >
+                </div>
+            </div>
+
+            <!-- Grille des modules -->
+            <div class="modules-grid" id="modulesGrid"></div>
+
+            <div class="modules-actions">
+                <button id="toggleModulesBtn">
+                    Afficher tous les modules
+                </button>
+            </div>
+            
+            <!-- Formulaire feedback -->
+            <div class="feedback-section">
+                <div class="feedback-card">
+                    <h2><i class="fas fa-comment-dots"></i> Votre avis compte</h2>
+                    <p class="feedback-text">Partagez votre expérience ou suggérez des améliorations</p>
+                    <form id="feedbackForm">
+                        <input type="text" name="name" placeholder="Votre nom" required>
+                        <textarea name="message" placeholder="Votre retour..." rows="4" required></textarea>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i> Envoyer
+                        </button>
+                        <p id="feedbackMessage"></p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <i class="fas fa-graduation-cap"></i> Université Sultan Moulay Slimane — Faculté Polydisciplinaire de Béni Mellal
+                <p>© 2026 Plateforme de Révision — Développé par <strong>H7ni</strong></p>
+                <p>Étudiant en MI-Informatique</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toggle Dark/Light Mode -->
+    <div id="themeToggle" class="theme-toggle">
+        <i class="fas fa-moon" style="font-size: 1.2rem; color: #fbbf24;"></i>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
